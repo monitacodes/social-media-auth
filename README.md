@@ -1,5 +1,7 @@
 # Social App Auth
 
+**Live demo:** https://monitacodes.github.io/social-media-auth/
+
 A REST API for a small social network: people register, log in, write posts, and
 publish them. Built with Express 5, Mongoose 9, and MongoDB.
 
